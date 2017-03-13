@@ -1,1 +1,1 @@
-Welcome to the FLDT wiki!
+Fast Linux Deployment Toolkit (FLDT) Can be used in a couple of configurations. Typically, a single image server serves up the images. It is also possible to deploy an image from a local multicast server, and pull images from a central image server.
